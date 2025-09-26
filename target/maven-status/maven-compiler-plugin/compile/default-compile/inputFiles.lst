@@ -1,0 +1,14 @@
+C:\code\backend\src\main\java\com\example\gearstore\GearstoreApplication.java
+C:\code\backend\src\main\java\com\example\gearstore\model\Product.java
+C:\code\backend\src\main\java\com\example\gearstore\repository\CartRepository.java
+C:\code\backend\src\main\java\com\example\gearstore\model\Order.java
+C:\code\backend\src\main\java\com\example\gearstore\repository\UserRepository.java
+C:\code\backend\src\main\java\com\example\gearstore\model\User.java
+C:\code\backend\src\main\java\com\example\gearstore\repository\ProductRepository.java
+C:\code\backend\src\main\java\com\example\gearstore\controller\AuthController.java
+C:\code\backend\src\main\java\com\example\gearstore\model\Cart.java
+C:\code\backend\src\main\java\com\example\gearstore\controller\WebController.java
+C:\code\backend\src\main\java\com\example\gearstore\controller\CartController.java
+C:\code\backend\src\main\java\com\example\gearstore\controller\ProductController.java
+C:\code\backend\src\main\java\com\example\gearstore\model\CartItem.java
+C:\code\backend\src\main\java\com\example\gearstore\repository\OrderRepository.java
